@@ -3,7 +3,7 @@
 Refer to [[Feature List]].
 
 ### alpha
-The current state of the project. All items with priority 1 & 2 need to be implemented while the project is in this stage.
+The current state of the project. All items with priority 1 & 2 need to be implemented while the project is in this stage. A set should be able to be written, compiled, and shipped entirely from QEMS2 before exiting this stage.
 
 ### beta
 Select, important enhancements with priority 3 & 4 should be implemented while the project is in this stage.

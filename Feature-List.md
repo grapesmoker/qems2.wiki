@@ -1,3 +1,9 @@
+Priority is assigned as follows:
+1 - needs to be functional for writing & editing to take place.
+2 - needs to be functional for packet compilation to take place.
+3 - short-term enhancements beyond packet compilation.
+4 - long-term enhancements.
+
 Category	|	Feature	|	Priority	|	Status	|	Misc. Notes
 ----------	|	----------	|	----------	|	----------	|	----------
 Administrative functions	|	Let people specify “should only be tossups” and so on for categories/subcategories when constructing distribution. Allow for “pairing” of categories to be required or prohibited -- e.g. “don’t put a Bible/Christian tossup and an Other Religion tossup in the same packet” or “always put a bonus on either psychology or economics in a packet with a tossup on social science that is neither psychology nor economics” should be something the person working on the distribution screen can specify. Eliminate all need to manually adjust subcategory placement.	|	1	|	In Progress	|	

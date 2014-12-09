@@ -1,8 +1,8 @@
 Priority is assigned as follows:
-1 - needs to be functional for writing & editing to take place.
-2 - needs to be functional for packet compilation to take place.
-3 - short-term enhancements beyond packet compilation.
-4 - long-term enhancements.
+  1. needs to be functional for writing & editing to take place.
+  2. needs to be functional for packet compilation to take place.
+  3. short-term enhancements beyond packet compilation.
+  4. long-term enhancements.
 
 Category	|	Feature	|	Priority	|	Status	|	Misc. Notes
 ----------	|	----------	|	----------	|	----------	|	----------
@@ -19,8 +19,7 @@ General human interface points	|	Every action should have feedback indicating it
 General human interface points	|	Let people edit their own questions in the tagging screen so they don’t have to delete and & reupload to fix small mistakes like an unclosed italic tag. Still don’t want general editing privileges--people, especially new writers, will just get into a tug-of-war with editors over changes.	|	1	|	Done.	|	People can edit questions until an editor locks the question.
 General human interface points	|	Related to the above, there should be a single-stream issue reporting & feature request system so that we can open up a document like this one and see all problems & suggestions in one place and Will and Jonathan can comment on the feasibility and timeframe for addressing them.	|	1	|		|	(the trello system already exists. I will take charge of integrating qems issues into it.)
 General human interface points	|	Searches with no results should display “no results” so a user knows the search was performed and didn’t hit anything; right now you get the same thing if you don’t click the button right or your Internet connection drops as if your search actually returns no results.	|	1	|	Done.	|	
-General human interface points	|	Tagging needs to be separate from editing; people should have the ability to edit tags for question type/category/etc. without needing an editor to intervene.	|	1	|	Done.	|	"
-"
+General human interface points	|	Tagging needs to be separate from editing; people should have the ability to edit tags for question type/category/etc. without needing an editor to intervene.	|	1	|	Done.	|	
 Writer functions	|	One unitary tagging system for all sets, to the extent possible. When we have something like VHSL only requiring “religion” but our internal distributions using “Christian/Bible” and “Nonchristian,” we should overlay our distro into whatever the allotment for “religion” is in the other set, etc.	|	1	|		|	
 Writer functions	|	Replace long time/place menus that require scrolling -- either give them more screen real estate so all options are viewable or pop them out.	|	1	|		|	
 Writer functions	|	The tagging page should have an easy way to return to the set - some kind of button that returns you to the home page for the tournament for which you wrote the question.	|	1	|	Done.	|	
